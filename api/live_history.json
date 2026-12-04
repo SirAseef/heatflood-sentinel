@@ -1142,5 +1142,18 @@
 "mean_temp_c": 21.33,
 "max_rain_24h_fc_mm": 67.7,
 "run": "Live site update run 47059819716"
+},
+{
+"generated_utc": "2026-12-04T08:00:39.259264+00:00",
+"events_streamed": 19380,
+"era5_latest": "2026-11-28 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 1,
+"max_level": 1,
+"hottest_city": "Hyderabad",
+"hottest_c": 27.5,
+"mean_temp_c": 19.69,
+"max_rain_24h_fc_mm": 58.3,
+"run": "Live site update run 47293681011"
 }
 ]
