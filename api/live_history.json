@@ -1259,5 +1259,18 @@
 "mean_temp_c": 13.03,
 "max_rain_24h_fc_mm": 37.1,
 "run": "Live site update run 48132992895"
+},
+{
+"generated_utc": "2026-12-09T11:37:27.978433+00:00",
+"events_streamed": 19440,
+"era5_latest": "2026-12-03 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 0,
+"max_level": 0,
+"hottest_city": "Turbat",
+"hottest_c": 28.7,
+"mean_temp_c": 19.08,
+"max_rain_24h_fc_mm": 71.3,
+"run": "Live site update run 48293063963"
 }
 ]
