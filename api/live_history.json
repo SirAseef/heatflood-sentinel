@@ -1402,5 +1402,18 @@
 "mean_temp_c": 9.69,
 "max_rain_24h_fc_mm": 0.7,
 "run": "Live site update run 49905632929"
+},
+{
+"generated_utc": "2026-12-17T06:02:13.495581+00:00",
+"events_streamed": 19340,
+"era5_latest": "2026-12-11 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 1,
+"max_level": 1,
+"hottest_city": "Karachi",
+"hottest_c": 25.1,
+"mean_temp_c": 15.6,
+"max_rain_24h_fc_mm": 11.0,
+"run": "Live site update run 49988351925"
 }
 ]
