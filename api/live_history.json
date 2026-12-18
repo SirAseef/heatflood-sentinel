@@ -1467,5 +1467,18 @@
 "mean_temp_c": 15.46,
 "max_rain_24h_fc_mm": 18.8,
 "run": "Live site update run 50299678175"
+},
+{
+"generated_utc": "2026-12-18T22:07:59.722493+00:00",
+"events_streamed": 19660,
+"era5_latest": "2026-12-12 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 1,
+"max_level": 1,
+"hottest_city": "Gwadar",
+"hottest_c": 22.4,
+"mean_temp_c": 10.92,
+"max_rain_24h_fc_mm": 31.2,
+"run": "Live site update run 50398373037"
 }
 ]
