@@ -1,18 +1,5 @@
 [
 {
-"generated_utc": "2026-10-27T22:22:01.296376+00:00",
-"events_streamed": 19660,
-"era5_latest": "2026-10-21 23:00:00",
-"forecast_host": "https://api.open-meteo.com/v1/forecast",
-"open_alerts": 2,
-"max_level": 2,
-"hottest_city": "Turbat",
-"hottest_c": 26.5,
-"mean_temp_c": 18.76,
-"max_rain_24h_fc_mm": 0.1,
-"run": "Live site update run 40594094832"
-},
-{
 "generated_utc": "2026-10-28T05:52:31.190659+00:00",
 "events_streamed": 19320,
 "era5_latest": "2026-10-22 23:00:00",
@@ -1558,5 +1545,18 @@
 "mean_temp_c": 15.97,
 "max_rain_24h_fc_mm": 70.7,
 "run": "Live site update run 51525171646"
+},
+{
+"generated_utc": "2026-12-24T18:52:59.550205+00:00",
+"events_streamed": 19580,
+"era5_latest": "2026-12-18 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 0,
+"max_level": 0,
+"hottest_city": "Karachi",
+"hottest_c": 16.8,
+"mean_temp_c": 9.84,
+"max_rain_24h_fc_mm": 77.7,
+"run": "Live site update run 51647466049"
 }
 ]
