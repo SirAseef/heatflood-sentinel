@@ -1,18 +1,5 @@
 [
 {
-"generated_utc": "2026-10-29T05:56:33.450850+00:00",
-"events_streamed": 19320,
-"era5_latest": "2026-10-23 23:00:00",
-"forecast_host": "https://api.open-meteo.com/v1/forecast",
-"open_alerts": 2,
-"max_level": 3,
-"hottest_city": "Karachi",
-"hottest_c": 34.1,
-"mean_temp_c": 27.14,
-"max_rain_24h_fc_mm": 0.8,
-"run": "Live site update run 40826163712"
-},
-{
 "generated_utc": "2026-10-29T13:13:12.500332+00:00",
 "events_streamed": 19480,
 "era5_latest": "2026-10-23 23:00:00",
@@ -1558,5 +1545,18 @@
 "mean_temp_c": 14.23,
 "max_rain_24h_fc_mm": 67.0,
 "run": "Live site update run 51906891086"
+},
+{
+"generated_utc": "2026-12-26T13:20:34.458227+00:00",
+"events_streamed": 19480,
+"era5_latest": "2026-12-20 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 4,
+"max_level": 3,
+"hottest_city": "Gwadar",
+"hottest_c": 19.1,
+"mean_temp_c": 12.82,
+"max_rain_24h_fc_mm": 65.0,
+"run": "Live site update run 51953452075"
 }
 ]
