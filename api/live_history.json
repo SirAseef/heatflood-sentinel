@@ -1,18 +1,5 @@
 [
 {
-"generated_utc": "2026-10-31T12:43:26.236098+00:00",
-"events_streamed": 19460,
-"era5_latest": "2026-10-25 23:00:00",
-"forecast_host": "https://api.open-meteo.com/v1/forecast",
-"open_alerts": 5,
-"max_level": 2,
-"hottest_city": "Turbat",
-"hottest_c": 35.2,
-"mean_temp_c": 25.75,
-"max_rain_24h_fc_mm": 12.7,
-"run": "Live site update run 41202276354"
-},
-{
 "generated_utc": "2026-10-31T21:42:15.477115+00:00",
 "events_streamed": 19640,
 "era5_latest": "2026-10-25 23:00:00",
@@ -1558,5 +1545,18 @@
 "mean_temp_c": 5.77,
 "max_rain_24h_fc_mm": 3.5,
 "run": "Live site update run 52400478650"
+},
+{
+"generated_utc": "2026-12-29T07:19:23.053869+00:00",
+"events_streamed": 19360,
+"era5_latest": "2026-12-23 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 3,
+"max_level": 3,
+"hottest_city": "Turbat",
+"hottest_c": 21.6,
+"mean_temp_c": 14.25,
+"max_rain_24h_fc_mm": 0.4,
+"run": "Live site update run 52471569247"
 }
 ]
