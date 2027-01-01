@@ -1,18 +1,5 @@
 [
 {
-"generated_utc": "2026-11-03T06:56:25.210142+00:00",
-"events_streamed": 19340,
-"era5_latest": "2026-10-28 23:00:00",
-"forecast_host": "https://api.open-meteo.com/v1/forecast",
-"open_alerts": 4,
-"max_level": 2,
-"hottest_city": "Hyderabad",
-"hottest_c": 35.1,
-"mean_temp_c": 27.63,
-"max_rain_24h_fc_mm": 10.8,
-"run": "Live site update run 41592916036"
-},
-{
 "generated_utc": "2026-11-03T19:33:56.745861+00:00",
 "events_streamed": 19600,
 "era5_latest": "2026-10-28 23:00:00",
@@ -1558,5 +1545,18 @@
 "mean_temp_c": 16.83,
 "max_rain_24h_fc_mm": 43.6,
 "run": "Live site update run 53104646431"
+},
+{
+"generated_utc": "2027-01-01T19:58:20.101217+00:00",
+"events_streamed": 19600,
+"era5_latest": "2026-12-26 23:00:00",
+"forecast_host": "https://api.open-meteo.com/v1/forecast",
+"open_alerts": 0,
+"max_level": 0,
+"hottest_city": "Gwadar",
+"hottest_c": 18.7,
+"mean_temp_c": 9.98,
+"max_rain_24h_fc_mm": 35.9,
+"run": "Live site update run 53191370624"
 }
 ]
